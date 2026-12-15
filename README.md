@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://kayapater.dev"><picture><source media="(max-width: 620px)" srcset="./assets/mobile.svg"><img src="./assets/profile.svg" width="724" alt="kayapater — Full-Stack Developer, available for new projects"></picture></a>
+  <a href="https://kayapater.dev"><picture><source media="(max-width: 620px)" srcset="./assets/showcase-kpass-mobile.svg"><img src="./assets/showcase-kpass.svg" width="724" alt="kayapater — Full-Stack Developer"></picture></a>
 </p>
 
 <p align="center">
