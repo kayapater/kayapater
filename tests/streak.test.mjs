@@ -115,7 +115,7 @@ test("formats current-year and historical dates like the existing card", () => {
   );
 });
 
-test("renders the expected dark 495x195 SVG card", () => {
+test("renders the expected dark 900x174 SVG card", () => {
   const svg = renderSvg(
     {
       totalContributions: 92,
@@ -135,15 +135,22 @@ test("renders the expected dark 495x195 SVG card", () => {
   );
 
   assert.match(svg, /^<svg[\s\S]*<\/svg>\s*$/);
-  assert.match(svg, /viewBox='0 0 495 195'/);
-  assert.match(svg, /fill='#151515'/);
-  assert.match(svg, /stroke='#FB8C00'/);
+  assert.match(svg, /viewBox="0 0 900 174"/);
+  assert.match(svg, /fill="#24232f"/);
+  assert.match(svg, /fill="#c2aff2"/);
   assert.match(svg, />Total Contributions</);
   assert.match(svg, />Current Streak</);
   assert.match(svg, />Longest Streak</);
   assert.match(svg, />92</);
   assert.match(svg, />1</);
   assert.match(svg, />2</);
+});
+
+test("shows explicit empty states instead of a misleading date", () => {
+  const today = "2026-12-15";
+  const svg = renderSvg(calculateStats([], today), today, today);
+  assert.match(svg, />No active streak</);
+  assert.match(svg, />No streak yet</);
 });
 
 test("does not overwrite the current card when GitHub returns an error", async () => {
