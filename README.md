@@ -18,8 +18,8 @@
 <p align="center">
   <a href="https://github.com/kayapater/h2g"><img src="./assets/h2g.svg" width="360" alt="h2g — Watch together with synced playback, live chat and a shared video queue. (React, Firebase, Tailwind)"></a>
   <a href="https://github.com/kayapater/kickscreen"><img src="./assets/kickscreen.svg" width="360" alt="KickScreen — Watch multiple Kick streams at once and switch chats without losing the feed. (TypeScript, React, Tailwind)"></a>
-  <a href="https://github.com/kayapater/qr-generator"><img src="./assets/qr.svg" width="360" alt="QR Generator — Design QR codes with gradients and export transparent PNGs in your browser. (JavaScript, HTML, CSS)"></a>
-  <a href="https://snopenaluminyum.com/"><img src="./assets/snopen.svg" width="360" alt="Snopen Alüminyum — Explore architectural aluminum systems on a custom company website. (HTML, CSS, JavaScript)"></a>
+  <a href="https://github.com/kayapater/qr-generator"><img src="./assets/qr-js.svg" width="360" alt="QR Generator — Design QR codes with gradients and export transparent PNGs in your browser. (JavaScript, HTML, CSS)"></a>
+  <a href="https://snopenaluminyum.com/"><img src="./assets/snopen-js.svg" width="360" alt="Snopen Alüminyum — Explore architectural aluminum systems on a custom company website. (HTML, CSS, JavaScript)"></a>
 </p>
 
 ## Games

@@ -37,6 +37,6 @@ Project artwork comes from the linked repositories, product sites and kayapater.
 - [Lua](https://www.lua.org/images/lua-logo.gif)
 - [FiveM](https://fivem.net/favicon.png)
 - [Tebex](https://www.tebex.io/favicon.png)
-- [JavaScript · ECMAScript specification favicon](https://tc39.es/ecma262/img/favicon.ico)
+- [JavaScript community logo by JSConf](https://github.com/voodootikigod/logo.js)
 
-The JavaScript badge uses the ECMAScript specification favicon. The [Lua logo](https://www.lua.org/images/) was designed by Alexandre Nakonechnyj.
+The [Lua logo](https://www.lua.org/images/) was designed by Alexandre Nakonechnyj.
