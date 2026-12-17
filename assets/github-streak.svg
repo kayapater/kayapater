@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 174" width="900" height="174"
     font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-  <title>GitHub activity as of 2026-12-16 UTC</title>
+  <title>GitHub activity as of 2026-12-17 UTC</title>
   <rect width="900" height="174" rx="16" fill="#24232f"/>
   <path d="M300 28V146 M600 28V146" stroke="#3a3848"/>
     <g transform="translate(150 0)">
@@ -11,9 +11,9 @@
     </g>
     <g transform="translate(450 0)">
       <rect x="-22" y="21" width="44" height="4" rx="2" fill="#52e9ae"/>
-      <text y="82" font-size="52" font-weight="700" fill="#52e9ae">1</text>
+      <text y="82" font-size="52" font-weight="700" fill="#52e9ae">0</text>
       <text y="115" font-size="23" font-weight="600" fill="#eeecf5">Current Streak</text>
-      <text y="147" font-size="18" fill="#bbb7cb">Dec 15</text>
+      <text y="147" font-size="18" fill="#bbb7cb">No active streak</text>
     </g>
     <g transform="translate(750 0)">
       <rect x="-22" y="21" width="44" height="4" rx="2" fill="#c2aff2"/>
